@@ -1,4 +1,4 @@
-# Optimal AAM Meidcal Vertiport Location in California
+# Optimal AAM Medical Vertiport Location in California
 
 This project optimizes the location of Advanced Air Mobility (AAM) medical vertiports using existing hospital heliports in California using a partial set covering problem.
 
